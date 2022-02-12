@@ -1,8 +1,8 @@
 Dev tasks
 
 Scope for future pull requests:
-- [ ] modify DEVELOPMENT.md to catch-up with code (e.g. makefile)
-- [ ] add to Makefile cleaning cache/temporary files
+- [x] modify DEVELOPMENT.md to catch-up with code (e.g. makefile)
+- [x] add to Makefile cleaning cache/temporary files
 - [ ] add coveralls support + badge
 - [ ] add git hook for linting and unit testing (or other checks to be done locally)
 
