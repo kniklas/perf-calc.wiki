@@ -11,6 +11,9 @@ Later:
 - [ ] add Sphinx documentation generation
 - [ ] add tox testing matrix (build, documentation, different python versions?)
 
+Asset class:
+- [ ] method to validate external identifier (ISIN) -> or separate class / module to handle multiple types of external identifiers
+
 Done:
 - [x] add build badge
 - [x] add dependabot
