@@ -1,6 +1,7 @@
 # Dev tasks
 
 Scope for future pull requests:
+- [ ] add yaml listing config and remove not required stuff
 - [ ] add git hook for linting and unit testing (or other checks to be done locally)
 - [ ] add tag to mark generic Python package structure (first version)
 
