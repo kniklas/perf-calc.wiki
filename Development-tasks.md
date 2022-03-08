@@ -1,8 +1,8 @@
 # Dev tasks
 
 Scope for future pull requests:
-- [ ] add yaml listing config and remove not required stuff
-- [ ] add git hook for linting and unit testing (or other checks to be done locally)
+- [x] add yaml listing config and remove not required stuff
+- [ ] add git hook for linting and unit testing (or other checks to be done locally) - check: https://mitelman.engineering/posts/python-best-practice/automating-python-best-practices-for-a-new-project/#how-to-install-and-use-pre-commit and https://github.com/pre-commit/pre-commit
 - [ ] add tag to mark generic Python package structure (first version)
 
 Later:
